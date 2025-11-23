@@ -4,6 +4,9 @@ This guide provides detailed instructions on how to set up the Link Layer Discov
 
 ![screenshot](img1.png)
 
+<img width="764" height="559" alt="image" src="https://github.com/user-attachments/assets/4d7f9ba4-6a9f-41b1-8705-123bc95b9928" />
+
+
 ## Prerequisites
 
 Before starting, ensure that you have administrative access to your Proxmox server and are familiar with basic Linux command line operations.
